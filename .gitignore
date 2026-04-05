@@ -1,0 +1,5 @@
+*secret.yaml
+
+.idea/
+*.iml
+.DS_Store
