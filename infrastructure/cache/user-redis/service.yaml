@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: user-redis-cache
+  namespace: microservices
+spec:
+  ports:
+    - port: 6379
+      targetPort: 6379
+  selector:
+    app: user-redis-cache

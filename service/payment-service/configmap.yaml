@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: payment-service-config
+  namespace: microservices
+data:
+  SPRING_PROFILES_ACTIVE: "docker"
+  SPRING_KAFKA_BOOTSTRAP_SERVERS: "kafka:9092"
+  MONGO_DB_URL: "mongodb://payment-mongo:27017/payments_db"
+  RANDOM_API_URL: "https://www.randomnumberapi.com"
